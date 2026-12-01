@@ -15,11 +15,11 @@
     "cli": "node packages/cli/dist/cli.js"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "oxfmt": "^0.72.0",
-    "oxlint": "^1.87.0",
-    "oxlint-tsgolint": "^7.0.2004",
-    "turbo": "^2.11.7",
+    "@types/node": "^24.19.4",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "turbo": "^2.11.13",
     "typescript": "catalog:"
   },
   "engines": {
